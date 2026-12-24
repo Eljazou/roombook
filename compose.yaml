@@ -73,6 +73,16 @@ services:
       retries: 5
     networks: [backend]
 
+  adminer:
+    image: adminer:6.3.2
+    profiles: [outils]
+    ports:
+      - "8080:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [backend]
+
 networks:
   frontend:
   backend:
