@@ -6,7 +6,7 @@ un proxy nginx, une API Python, une base PostgreSQL et un cache Redis.
 ## Lancer le projet
 
 ```bash
-git clone <url-du-depot> roombook && cd roombook
+git clone https://github.com/Eljazou/roombook.git && cd roombook
 cp .env.example .env
 docker compose up -d
 ```
